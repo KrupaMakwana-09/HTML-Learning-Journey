@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body {
+                background-color: lightgray;
+                margin: 0;
+                font-family: Arial, sans-serif;
+            }
+            h2{
+                color: #14213D;
+            }
+            
+        </style>
+    </head>
+<body>
+
+<!-- Hidden Attributes -->
+<h2>Using Hidden Attributes</h2>
+
+<p>This is a paragraph with a hidden attribute.</p>
+<P hidden>This text is hidden.</P>
+<p>Click the button to toggle the visibility of the hidden paragraph.</p>
+<button onclick="toggleHidden()">Toggle Hidden</button>
+
+<!-- The data-* Attributes -->
+<h2>The data-* Attributes</h2>
+
+<ul>
+  <li data-color="red" onclick="showColor(this)">Apple</li>
+  <li data-color="yellow" onclick="showColor(this)">Banana</li>
+  <li data-color="orange" onclick="showColor(this)">Orange</li>
+</ul>
+
+<p>Click a fruit to see its color.</p>
+<p id="result"></p>
+
+<script>
+function showColor(fruit) {
+  document.getElementById("result").innerHTML = fruit.innerHTML + " is " + fruit.dataset.color + ".";
+}
+</script>
+
+<!-- Content Editable -->
+<h2>Content Editable Attributes</h2>
+<p contenteditable="true">Click here to edit this text.</p>
+<p>This paragraph cannot be changed.</p>
+
+<!--spellcheck Attribute-->
+<h2>Spellcheck Attribute</h2>
+<p spellcheck="true" contenteditable="true">This text will be checked for spelling errors.</p>
+<p spellcheck="false" contenteditable="true">This text will not be checked for spelling errors.</p>
+
+<!-- Translate Attribute -->
+ <h2>Translate Attribute</h2>
+ <p translate="yes">This Text Will Be Translated.</p>
+ <p translate="no">This Text Will Not Be Translated.</p>
+
+ <!-- Dir Attribute -->
+<h2>Dir Attribute</h2>
+<p dir="ltr">This text will be displayed left-to-right.</p>
+<p dir="rtl">This text will be displayed right-to-left.</p>
+<p dir="auto">This text will be displayed based on the language of the content.</p>
+
+
+</body>
+</html>
