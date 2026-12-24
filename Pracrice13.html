@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Haven</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #FFF4E5;
+            margin: 0;
+        }
+
+        .navbar {
+            background-color: #14213D;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .welcome {
+            text-align: center;
+            background-color: #FFE4C4;
+            padding: 20px;
+        }
+
+        .books {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .book {
+            display: inline-block;
+            background-color: white;
+            border: 1px solid brown;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 10px;
+            width: 180px;
+        }
+
+        .book img {
+            width: 150px;
+            height: 200px;
+        }
+
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #14213D;
+            color: white;
+        }
+
+        footer {
+            background-color: #14213D;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="navbar">
+        <h1>📚 Book Haven</h1>
+
+        <a href="#home">Home</a>
+        <a href="#books">Books</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Welcome Section -->
+    <div class="welcome" id="home">
+        <h1>Welcome to Book Haven</h1>
+        <p>Explore your favourite books at affordable prices.</p>
+    </div>
+
+    <!-- Books Section -->
+    <div class="books" id="books">
+
+        <h2>Available Books</h2>
+
+        <div class="book">
+            <img src="alchemist.jpg" alt="The Alchemist">
+            <h3>The Alchemist</h3>
+            <p>Price: ₹299</p>
+        </div>
+
+        <div class="book">
+            <img src="atomic.jpg" alt="Atomic Habits">
+            <h3>Atomic Habits</h3>
+            <p>Price: ₹499</p>
+        </div>
+
+        <div class="book">
+            <img src="ikigai.jpg" alt="Ikigai">
+            <h3>Ikigai</h3>
+            <p>Price: ₹350</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <!-- Book Details Table -->
+    <h2 style="text-align:center;">Book Details</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Book</th>
+                <th>Author</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>The Alchemist</td>
+                <td>Paulo Coelho</td>
+                <td>₹299</td>
+            </tr>
+
+            <tr>
+                <td>Atomic Habits</td>
+                <td>James Clear</td>
+                <td>₹499</td>
+            </tr>
+
+            <tr>
+                <td>Ikigai</td>
+                <td>Hector Garcia</td>
+                <td>₹350</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h3>Contact Us</h3>
+        <p>Email: bookhaven@gmail.com</p>
+        <p>© 2026 Book Haven</p>
+    </footer>
+
+</body>
+</html>
