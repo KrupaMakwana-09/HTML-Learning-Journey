@@ -1,0 +1,67 @@
+<html>
+    <head>
+        <title>Html Button</title>
+    </head>
+    <style>
+        h1 {
+            text-align: center;
+            color: #14213D;
+        }
+        .stylebtn {
+            background-color: #4CAF50; /* Green */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+            border-radius: 12px;
+        }
+    </style>
+<body>
+    <h1>Html Buttons</h1>
+
+    <!--Click Me Button-->
+    <p>This is a basic HTML button. It can be clicked, but it will not do anything until you add an action to it.</p>
+    <button>Click Me</button>
+    <br><br>
+
+    <!--Styling HTML Buttons-->
+    <p>You can style HTML buttons using CSS. Below is an example of a styled button.</p>
+    <button class="stylebtn">Styled Button</button>
+    <br><br>
+
+    <!--Disabled Buttons-->
+    <p>You can disable HTML buttons using the "disabled" attribute. Below is an example of a disabled button.</p>
+    <button disabled>Disabled Button</button>
+    <br><br>
+
+    <!--Button with JavaScript Action-->
+    <p>You can add actions to HTML buttons using JavaScript. Below is an example of a button that shows an alert when clicked.</p>
+    <button onclick="alert('Welcome!')">JavaScript Button</button>
+    <br><br>
+
+    <!--HTML Button Types-->
+    <p>There are different types of HTML buttons:</p>
+    <ol>
+        <li><button type="button">Button</button></li>
+        <li><button type="submit">Submit</button></li>
+        <li><button type="reset">Reset</button></li>
+    </ol>
+    <p>Buttons are often used inside forms,</p>
+    <br>
+
+    <!--Submit and Reset Buttons Example-->
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+        <br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+
+</body>
+</html>
