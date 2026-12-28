@@ -1,0 +1,121 @@
+<html>
+<head>
+    <title>Registration Form</title>
+<style>
+    body{
+        background-color: cornsilk;
+    }
+    h1{
+        text-align: center;
+        color: black;
+    }
+</style>
+</head>
+<body>
+    <h1>Registration Form</h1>
+
+    <form>
+        
+        <label>Enter First Name:</label>
+        <input type="text" required>
+        <br><br>
+
+        <label>Enter Second Name:</label>
+        <input type="text" required>
+        <br><br>
+
+        <label>Enter Email:</label>
+        <input type="email" required placeholder="Enter your Email">
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password"
+               name="password"
+               placeholder="Enter your password"
+               maxlength="20"
+               minlength="8"
+               required>
+        <br><br>
+
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobile"
+                          placeholder="Enter mobile number"
+                          pattern="[0-9]{10}" required>
+        <br><br>
+
+        <label>Date:</label>
+        <input type="date" placeholder="dd/mm/yyyy">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <label>Your Hobbies:</label>
+        <input type="checkbox">Reading
+        <input type="checkbox">Playing Game
+        <input type="checkbox">Coding
+        <input type="checkbox">Dancing
+        <br><br>
+
+        <label>Select Your Color:</label>
+        <input type="color">
+        <br><br>
+
+        <label>Select City:</label>
+        <select name="city">
+        <option value="">Select City</option>
+        <option value="Rajkot">Rajkot</option>
+        <option value="Surat">Surat</option>
+        <option value="Ahmedabad">Ahmedabad</option>
+        <option value="Gondal">Gondal</option>
+        <option value="Morbi">Morbi</option>
+        </select>
+        <br><br>
+
+        <label>Enter Address:</label>
+        <textarea name="address" rows="4" cols="30"></textarea>
+        <br><br>
+
+        <label>Upload Photo:</label>
+        <input type="file" name="photo" accept="image/*">
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+
+        <br><br>
+
+        <h2>HTML Fieldset and Legend</h2>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>Enter Your Name:</label>
+            <input type="text" name="name" value="name" required>
+            <br><br>
+
+            <label>Enter Your Email</label>
+            <input type="email" value="email" name="email" placeholder="xyz@gmail.com" required>
+            <br><br>
+
+            <label>Select Time:</label>
+            <input type="time" value="time" min="9:00" max="12:00">
+            <br><br>
+
+            <label>Appointment Date and Time:</label>
+            <input type="datetime-local" name="appointment" required>
+            <br><br>
+
+            <label>Select File:</label>
+            <input type="file" name="file">
+            <br><br>
+            
+            
+        </fieldset>
+
+    </form>
+</body>
+</html>
