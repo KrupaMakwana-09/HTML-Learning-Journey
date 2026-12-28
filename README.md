@@ -1,134 +1,167 @@
 # 🌐 HTML Learning Journey
 
-Welcome to my HTML Learning Journey! 🚀
+Welcome to my HTML Learning Journey repository! 👩‍💻
 
-This repository contains my HTML practice programs,
-examples, and mini projects created during my
-web development learning journey.
+This repository contains my HTML practice programs, examples, and mini projects created during my web development learning journey.
 
----
+## 🎯 Learning Objectives
+
+- Learn HTML from beginner to advanced level.
+- Understand the structure of web pages.
+- Practice different HTML tags and attributes.
+- Build simple and meaningful web pages.
+- Prepare for CSS and JavaScript.
 
 ## 📚 Topics Covered
 
-### 🔹 HTML Fundamentals
-- [x] Introduction to HTML
-- [x] HTML Document Structure
-- [x] HTML Elements and Attributes
-- [x] Headings and Paragraphs
+### 1. HTML Fundamentals
+- [x] HTML Introduction
+- [x] HTML Basic Structure
+- [x] Headings
+- [x] Paragraphs
 - [x] Comments
+- [x] Horizontal Rules
+- [x] Line Breaks
 
-### 🔹 Text Formatting
-- [x] Bold and Italic Text
-- [x] Strong and Emphasis
-- [x] Underline and Highlight
+### 2. Text Formatting
+- [x] Bold and Strong
+- [x] Italic and Emphasis
+- [x] Underline
+- [x] Mark and Small
 - [x] Subscript and Superscript
+- [x] Deleted and Inserted Text
 - [x] Quotations and Citations
 - [x] Abbreviations and Addresses
+- [x] Bi-directional Text
 
-### 🔹 HTML Lists
-- [x] Ordered Lists
-- [x] Unordered Lists
-- [x] Nested Lists
-
-### 🔹 HTML Links
+### 3. Links and Images
 - [x] Hyperlinks
-- [x] Internal and External Links
 - [x] Email Links
-- [x] Target Attribute
-
-### 🔹 HTML Images
-- [x] Image Tag
-- [x] Image Attributes
+- [x] Image Tags
 - [x] Image Maps
 - [x] Background Images
 - [x] Favicon
 
-### 🔹 HTML Tables
-- [x] Table Structure
-- [x] Table Rows and Columns
+### 4. Lists and Tables
+- [x] Ordered Lists
+- [x] Unordered Lists
+- [x] Nested Lists
+- [x] HTML Tables
 - [x] Table Headings
 - [x] Rowspan and Colspan
 
-### 🔹 HTML Styling
+### 5. HTML Forms
+- [x] Form Tag
+- [x] Input Fields
+- [x] Text and Password
+- [x] Email and Number
+- [x] Radio Buttons
+- [x] Checkboxes
+- [x] Date and Time
+- [x] File Upload
+- [x] Textarea
+- [x] Select and Option
+- [x] Fieldset and Legend
+- [x] Submit and Reset Buttons
+
+### 6. Advanced HTML
+- [x] Div and Span
+- [x] Class and ID
+- [x] Block and Inline Elements
+- [x] Semantic Elements
+- [x] Header, Footer and Navigation
+- [x] Section and Article
+- [x] Iframe
+- [x] Audio and Video
+- [x] HTML Entities
+- [x] Meta Tags
+
+### 7. Basic Styling
 - [x] Inline CSS
+- [x] Internal CSS
+- [x] External CSS
 - [x] Text Color
 - [x] Background Color
-- [x] Font Family and Font Size
-- [x] Text Alignment
-- [x] Borders
+- [x] Font Size and Font Family
 - [x] Margin and Padding
-- [x] Div and Span
-
----
+- [x] Borders
+- [x] Width and Height
+- [x] Text Alignment
 
 ## 💻 Practice Projects
 
-- Save Our Planet Web Page
-- My Hobbies Web Page
-- Travel Web Page
-- Solar System Web Page
-
----
+- 🌍 Save Our Planet
+- 🪐 Solar System
+- ✈️ Travel Website
+- 🎨 Hobbies Website
+- 📝 Registration Form
+- 🔐 Login Form
+- 🚀 HTML Final Mini Project
 
 ## 🛠️ Technologies Used
 
 - HTML5
-- CSS3 (Basic Styling)
+- Basic CSS
 - Visual Studio Code
-- Git
-- GitHub
+- Git and GitHub
 
----
+## 📊 Learning Progress
 
-## 🎯 Learning Progress
+| Technology | Status |
+|------------|--------|
+| HTML | 🟢 Mostly Completed |
+| CSS | 🟡 In Progress |
+| JavaScript | ⚪ Upcoming |
+| C++ | ⚪ Upcoming |
+| DSA | ⚪ Upcoming |
+| Node.js | ⚪ Upcoming |
+| MongoDB | ⚪ Upcoming |
 
-- [x] HTML Basics
-- [x] Text Formatting
-- [x] Lists
-- [x] Links
-- [x] Images
-- [x] Tables
-- [x] Basic Styling
-- [ ] Advanced HTML Practice
+## 🚀 Future Goals
 
----
+- [ ] Complete CSS
+- [ ] Learn JavaScript
+- [ ] Build Responsive Websites
+- [ ] Learn C++
+- [ ] Complete Data Structures and Algorithms
+- [ ] Learn React.js
+- [ ] Learn Backend Development
+- [ ] Build Full Stack Projects
 
-## 🚀 Upcoming Learning Roadmap
+## 📂 How to Use This Repository
 
-- [ ] CSS
-- [ ] JavaScript
-- [ ] C++
-- [ ] Data Structures and Algorithms
-- [ ] React.js
-- [ ] Node.js
-- [ ] Full Stack Development
+1. Clone this repository.
 
----
+```bash
+git clone https://github.com/KrupaMakwana-09/HTML-Learning-Journey.git
+```
 
-## 🎯 Learning Goals
+2. Open the folder in VS Code.
 
-- Build a strong foundation in web development.
-- Practice coding regularly.
-- Create real-world websites.
-- Improve problem-solving skills.
-- Become a Full Stack Developer.
+3. Open any HTML file in your browser.
 
----
+## 🌱 What I Learned
 
-## 📖 Learning Resources
+- How to create web pages using HTML.
+- How to structure website content.
+- How to create forms and tables.
+- How to use semantic HTML.
+- How to embed images, videos and audio.
+- How to upload projects using Git and GitHub.
+
+## 📖 Learning Resource
 
 - [W3Schools](https://www.w3schools.com/html/)
-- [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML)
+
+## 👩‍💻 Connect With Me
+
+- GitHub: [Krupa Makwana](https://github.com/KrupaMakwana-09)
+- LinkedIn: [Krupa Makwana](https://www.linkedin.com/in/krupa-makwana-33552231a/)
+
+## ⭐ Support
+
+If you like this repository, consider giving it a star!
 
 ---
 
-## 🌐 Connect With Me
-
-- [GitHub](https://github.com/KrupaMakwana-09)
-- [LinkedIn](https://linkedin.com/in/krupa-makwana-33552231a)
-
----
-
-⭐ Thank you for visiting my repository!
-
-**Happy Coding! 💻**
+### 💜 Keep Learning, Keep Coding, Keep Growing!
