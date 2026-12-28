@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="My HTML Learning Journey Project">
+
+    <meta name="author" content="Krupa">
+
+    <title>My HTML Learning Journey</title>
+
+    <style>
+        body {
+            background-color: #fff5f7;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background-color: #d88ca1;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #85485d;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .topic {
+            background-color: #ffe0e9;
+            padding: 15px;
+            margin: 10px;
+            border: 1px solid pink;
+        }
+
+        #intro {
+            text-align: center;
+            color: #85485d;
+        }
+
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+
+        article {
+            background-color: #fce4ec;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        aside {
+            background-color: #fff0f5;
+            padding: 15px;
+        }
+
+        footer {
+            background-color: #85485d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 1. Header -->
+
+    <header>
+        <h1>My HTML Learning Journey</h1>
+        <p>From Beginner to Web Developer</p>
+    </header>
+
+    <!-- 2. Navigation -->
+
+    <nav>
+        <a href="#intro">Home</a>
+        <a href="#div-span">Div & Span</a>
+        <a href="#elements">Elements</a>
+        <a href="#media">Media</a>
+        <a href="#iframe">Iframe</a>
+    </nav>
+
+    <!-- 3. Main Content -->
+
+    <main>
+
+        <section id="intro">
+            <h2>About My Journey</h2>
+
+            <p>
+                I am learning
+                <span class="highlight">Web Development</span>.
+            </p>
+
+            <p>
+                My goal is to become a
+                <span class="highlight">Full Stack Developer</span>.
+            </p>
+        </section>
+
+        <!-- 4. Div, Span, Class and ID -->
+
+        <section id="div-span">
+
+            <h2>Div, Span, Class & ID</h2>
+
+            <div class="topic">
+                <h3>HTML</h3>
+                <p>I have completed most HTML topics.</p>
+            </div>
+
+            <div class="topic">
+                <h3>CSS</h3>
+                <p>I am currently learning CSS.</p>
+            </div>
+
+            <div class="topic">
+                <h3>JavaScript</h3>
+                <p>My next topic is JavaScript.</p>
+            </div>
+
+            <p>
+                My favourite subject is
+                <span class="highlight">Web Development</span>.
+            </p>
+
+        </section>
+
+        <!-- 5. Block and Inline Elements -->
+
+        <section id="elements">
+
+            <h2>Block & Inline Elements</h2>
+
+            <h3>Block Elements</h3>
+
+            <div class="topic">This is first DIV.</div>
+
+            <div class="topic">This is second DIV.</div>
+
+            <h3>Inline Elements</h3>
+
+            <p>
+                I love <b>HTML</b>,
+                <i>CSS</i> and
+                <span class="highlight">JavaScript</span>.
+            </p>
+
+        </section>
+
+        <!-- 6. Semantic Elements -->
+
+        <section>
+
+            <h2>Semantic Elements</h2>
+
+            <article>
+                <h3>What is HTML?</h3>
+
+                <p>
+                    HTML stands for HyperText Markup Language.
+                    It is used to create webpages.
+                </p>
+            </article>
+
+            <article>
+                <h3>What is CSS?</h3>
+
+                <p>
+                    CSS is used to style webpages.
+                </p>
+            </article>
+
+            <aside>
+                <h3>Learning Tip</h3>
+
+                <p>
+                    Practice coding every day.
+                </p>
+            </aside>
+
+        </section>
+
+        <!-- 7. Audio and Video -->
+
+        <section id="media">
+
+            <h2>Audio & Video</h2>
+
+            <h3>Audio Player</h3>
+
+            <audio controls>
+                <source src="horse.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+
+            <h3>Video Player</h3>
+
+            <video width="320" controls>
+                <source src="mov_bbb.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+        </section>
+
+        <!-- 8. Iframe -->
+
+        <section id="iframe">
+
+            <h2>HTML Iframe</h2>
+
+            <p>My Registration Form:</p>
+
+            <iframe
+                src="Loginform.html"
+                width="100%"
+                height="350"
+                title="Registration Form">
+            </iframe>
+
+        </section>
+
+        <!-- 9. HTML Entities -->
+
+        <section>
+
+            <h2>HTML Entities</h2>
+
+            <p>Copyright: &copy; 2026</p>
+
+            <p>Registered: &reg;</p>
+
+            <p>Indian Rupee: &#8377;</p>
+
+            <p>Less than: &lt;</p>
+
+            <p>Greater than: &gt;</p>
+
+            <p>Ampersand: &amp;</p>
+
+            <p>HTML Tag: &lt;h1&gt;</p>
+
+        </section>
+
+    </main>
+
+    <!-- 10. Footer -->
+
+    <footer>
+        <p>&copy; 2026 My HTML Learning Journey</p>
+
+        <p>Made with HTML & CSS</p>
+    </footer>
+
+</body>
+
+</html>
